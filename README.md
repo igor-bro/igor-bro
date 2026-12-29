@@ -1,68 +1,27 @@
-# 👋 Igor Kushneruk — AI/ML Engineer | Data Analyst | Full Stack Developer
+# Igor Kushneruk
 
-![Location](https://img.shields.io/badge/📍_Paris-France-blue)
-![Python](https://img.shields.io/badge/Python-Expert-green?logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-Advanced-yellow?logo=javascript)
-![SQL](https://img.shields.io/badge/SQL-Expert-blue?logo=postgresql)
-![BigQuery](https://img.shields.io/badge/BigQuery-Expert-orange?logo=googlebigquery)
-![React](https://img.shields.io/badge/React-Advanced-61DAFB?logo=react)
+Python developer focused on AI/ML agents, data engineering, and automation. Experienced trader and trading-algorithm developer (TradingView / Pine Script, Python). Currently pursuing an MSc in Computer Science (AI & ML) at Woolf via GoIT Neoversity. Based in Paris, France.
 
-## 💼 About Me
-
-AI/ML Engineer & Data Analyst & Full Stack Developer with 5+ years in IT. 
-Passionate about building scalable data solutions, web applications, and AI-driven tools. 
-Entrepreneur & Investor focused on innovative tech.
-
-**Expertise:**
-
-- 📊 Data Analysis: Python, SQL, BigQuery, Pandas, NumPy
-- 🌐 Web Development: JavaScript, React, HTML/CSS, TypeScript
-- 📈 Visualization: Tableau, PowerBI, Matplotlib
-- 🤖 AI/ML: Machine Learning, Data Science workflows
-- ☁️ Cloud: Google Cloud, Data Pipelines
-
-## 🔗 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/igor-kushneruk)
-[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:kushneruk.igor@gmail.com)
-
-## 🏆 Highlights
-
-- ✅ 100+ successful releases
-- ✅ 5+ years experience in IT
-- ✅ Specialized in AI/ML, data analytics, web development, and cloud infrastructure
-- ✅ Contributor to open-source projects
-
-## 📌 Featured Projects
-
-### 🔥 Top Repositories
-
-- **[project-03-team](https://github.com/igor-bro/project-03-team)** — Mobile-First Adaptive Design (CSS)
-- **[fin-consult](https://github.com/igor-bro/fin-consult)** — Financial Analytics Dashboard (HTML)
-- **[btc-cycle-timer](https://github.com/igor-bro/btc-cycle-timer)** — BTC Market Cycle Analysis (Python)
-- **[goit-pycore-hw-08](https://github.com/igor-bro/goit-pycore-hw-08)** — Address Book Application (Python)
-- **[Tutorial-GoIT](https://github.com/igor-bro/Tutorial-GoIT)** — JavaScript Learning Repository (HTML/JS)
-
-## 📊 GitHub Stats
-
-![Igor's GitHub Stats](https://github-readme-stats.vercel.app/api?username=igor-bro&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=igor-bro&layout=compact&theme=radical)
-
-## 🛠️ Tech Stack
-
-**Languages:**  
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)
-
-**Frameworks & Tools:**  
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![BigQuery](https://img.shields.io/badge/-BigQuery-669DF6?logo=googlebigquery&logoColor=white)
-![Tableau](https://img.shields.io/badge/-Tableau-E97627?logo=tableau&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
+[LinkedIn](https://www.linkedin.com/in/igorkushneruk) · [Email](mailto:kushneruk.igor@gmail.com)
 
 ---
 
-⭐️ From [igor-bro](https://github.com/igor-bro)
+## Featured projects
+
+- **[smart-home-multi-agent-system](https://github.com/igor-bro/smart-home-multi-agent-system)** — Multi-agent smart-home assistant built with LangGraph, MCP, RAG, guardrails and human-in-the-loop, with a Docker edge gateway.
+- **[research-report-multi-agent-system](https://github.com/igor-bro/research-report-multi-agent-system)** — Multi-agent research and report pipeline with LangGraph, a custom MCP server, guardrails, human approval and LangSmith tracing.
+- **[olympic-medallion-data-pipeline](https://github.com/igor-bro/olympic-medallion-data-pipeline)** — Olympic athlete data pipeline with a landing/bronze/silver/gold lake, Airflow, Spark, Kafka streaming and MySQL, running in Docker.
+- **[arxiv-semantic-hybrid-search](https://github.com/igor-bro/arxiv-semantic-hybrid-search)** — Semantic and hybrid search over arXiv papers using SPECTER2 embeddings, Pinecone and BM25 with reciprocal rank fusion.
+- **[btc-cycle-timer](https://github.com/igor-bro/btc-cycle-timer)** — Bitcoin 4-year cycle timer with Streamlit and CLI views, Plotly charts, multilingual UI and optional Telegram summaries.
+- **[foodies-recipe-api](https://github.com/igor-bro/foodies-recipe-api)** — Team project: recipe REST API with Express, TypeScript, PostgreSQL/Sequelize, JWT and Swagger.
+
+---
+
+## Skills
+
+Python · LangGraph · LangChain · MCP · RAG · ChromaDB · Pinecone · sentence-transformers · FastAPI · Streamlit · Plotly · PySpark · Airflow · Kafka · MySQL / PostgreSQL · Docker · pytest · TypeScript / Express · Pine Script
+
+---
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=igor-bro&show_icons=true&theme=transparent&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=igor-bro&layout=compact&theme=transparent&hide_border=true)
